@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitectura de Computadoras - Kevin Daniel Martínez Ibarra</title>
+
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d1b2a;
+            color: #e0e1dd;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container{
+            max-width: 1000px;
+            margin: auto;
+            background-color: #1b263b;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
+        }
+
+        h1{
+            text-align: center;
+            color: #d4af37;
+            border-bottom: 3px solid #d4af37;
+            padding-bottom: 10px;
+        }
+
+        h2{
+            color: #f4d35e;
+            border-bottom: 1px solid #415a77;
+            padding-bottom: 5px;
+        }
+
+        h3{
+            color: #ffd166;
+        }
+
+        h4{
+            color: #e9c46a;
+        }
+
+        p{
+            text-align: justify;
+        }
+
+        nav{
+            background-color: #243447;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 5px solid #d4af37;
+        }
+
+        nav ul{
+            list-style: none;
+            padding-left: 0;
+        }
+
+        nav ul li{
+            margin: 8px 0;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: #ffffff;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover{
+            color: #d4af37;
+        }
+
+        .unidad{
+            margin-top: 35px;
+            padding: 20px;
+            background-color: #243447;
+            border-radius: 8px;
+            border-left: 5px solid #d4af37;
+        }
+
+        .numero{
+            color: #ffd166;
+            font-weight: bold;
+        }
+
+        ul{
+            padding-left: 20px;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #2d4059;
+        }
+
+        th, td{
+            border: 1px solid #415a77;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th{
+            background-color: #d4af37;
+            color: #000;
+        }
+
+        .datos{
+            background-color: #324a5f;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        footer{
+            text-align: center;
+            margin-top: 30px;
+            color: #d4af37;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Arquitectura de Computadoras</h1>
+
+    <div class="datos">
+        <p><strong>Alumno:</strong> Kevin Daniel Martínez Ibarra</p>
+        <p><strong>Materia:</strong> Arquitectura de Computadoras</p>
+    </div>
+
+    <nav>
+        <h2>Índice General</h2>
+
+        <ul>
+            <li><a href="#unidad1">1. Unidad 1: Arquitecturas de Cómputo</a></li>
+            <li><a href="#unidad2">2. Unidad 2: Estructura y Funcionamiento del Procesador</a></li>
+            <li><a href="#unidad3">3. Unidad 3: Selección de Componentes para Ensamble</a></li>
+            <li><a href="#unidad4">4. Unidad 4: Procesamiento Paralelo</a></li>
+            <li><a href="#practicas">5. Prácticas de Laboratorio</a></li>
+        </ul>
+    </nav>
+
+    <section id="unidad1" class="unidad">
+        <h2>Unidad 1: Arquitecturas de Cómputo</h2>
+
+        <ul>
+            <li><span class="numero">1.1</span> Modelos de Arquitectura Computacional
+                <ul>
+                    <li>Arquitecturas clásicas</li>
+                    <li>Arquitecturas segmentadas</li>
+                    <li>Sistemas multiprocesamiento</li>
+                </ul>
+            </li>
+
+            <li><span class="numero">1.2</span> Evaluación de Componentes
+                <ul>
+                    <li>Arquitecturas</li>
+                    <li>Unidad Central de Procesamiento (CPU)</li>
+                    <li>Unidad Aritmética Lógica (ALU)</li>
+                    <li>Unidad de Control</li>
+                    <li>Registros y Memoria</li>
+                </ul>
+            </li>
+
+            <li><span class="numero">1.3</span> Memoria Principal (Caché)</li>
+            <li><span class="numero">1.4</span> Entrada y Salida</li>
+            <li><span class="numero">1.5</span> Acceso Directo</li>
+            <li><span class="numero">1.6</span> Buses y Jerarquía</li>
+            <li><span class="numero">1.7</span> Introducción General</li>
+        </ul>
+    </section>
+
+    <section id="unidad2" class="unidad">
+        <h2>Unidad 2: Estructura y Funcionamiento del Procesador</h2>
+
+        <ul>
+            <li><span class="numero">2.1</span> Organización Interna del Procesador</li>
+            <li><span class="numero">2.2</span> Estructura de Registros</li>
+            <li><span class="numero">2.3</span> Ciclo de Instrucción</li>
+            <li><span class="numero">2.4</span> Modos de Direccionamiento</li>
+            <li><span class="numero">2.5</span> Casos de Estudio</li>
+        </ul>
+    </section>
+
+    <section id="unidad3" class="unidad">
+        <h2>Unidad 3: Selección de Componentes para Ensamble</h2>
+
+        <ul>
+            <li><span class="numero">3.1</span> Chipset y sus Elementos</li>
+            <li><span class="numero">3.2</span> Aplicaciones de Almacenamiento y Fuente de Alimentación</li>
+            <li><span class="numero">3.3</span> Ambientes de Servicio</li>
+        </ul>
+    </section>
+
+    <section id="unidad4" class="unidad">
+        <h2>Unidad 4: Procesamiento Paralelo</h2>
+
+        <ul>
+            <li><span class="numero">4.1</span> Procesos Básicos de Computación Paralela</li>
+            <li><span class="numero">4.2</span> Clasificación de la Computación Paralela</li>
+            <li><span class="numero">4.3</span> Sistemas de Memoria Compartida</li>
+            <li><span class="numero">4.4</span> Sistemas de Memoria Distribuida</li>
+            <li><span class="numero">4.5</span> Casos de Estudio</li>
+        </ul>
+    </section>
+
+    <section id="practicas" class="unidad">
+        <h2>Prácticas de Laboratorio</h2>
+        <article>
+            <h3>Práctica 1: Reconocimiento de Componentes de Hardware</h3>
+
+            <div class="datos">
+                <p><strong>Alumno:</strong> Kevin Daniel Martínez Ibarra</p>
+                <p><strong>Equipo:</strong> 4</p>
+            </div>
+
+            <p>
+                Durante esta práctica se realizó el análisis físico de la tarjeta madre
+                del equipo de laboratorio, observando sus especificaciones, compatibilidad
+                con componentes y funcionamiento general dentro de un sistema de cómputo.
+            </p>
+
+            <h4>Especificaciones de la Tarjeta Madre</h4>
+
+            <table>
+                <tr>
+                    <th>Características</th>
+                    <th>Especificación</th>
+                </tr>
+
+                <tr>
+                    <td>Marca</td>
+                    <td>Intel</td>
+                </tr>
+
+                <tr>
+                    <td>Modelo</td>
+                    <td>D845EP1 (Serie 845)</td>
+                </tr>
+
+                <tr>
+                    <td>Año de fabricación</td>
+                    <td>2002 - 2003</td>
+                </tr>
+
+                <tr>
+                    <td>Formato</td>
+                    <td>Micro-ATX</td>
+                </tr>
+
+                <tr>
+                    <td>Fuente compatible</td>
+                    <td>ATX de 20 pines</td>
+                </tr>
+
+                <tr>
+                    <td>Socket</td>
+                    <td>Socket 478</td>
+                </tr>
+
+                <tr>
+                    <td>Procesadores compatibles</td>
+                    <td>Intel Pentium 4 e Intel Celeron</td>
+                </tr>
+
+                <tr>
+                    <td>Velocidad soportada</td>
+                    <td>Hasta 2.8 GHz dependiendo del BIOS</td>
+                </tr>
+            </table>
+
+            <h4>Características de la Memoria RAM</h4>
+
+            <ul>
+                <li>Tipo de memoria: DDR1.</li>
+                <li>Velocidades compatibles: DDR 200 MHz (PC1600) y DDR 266 MHz (PC2100).</li>
+                <li>Cantidad de ranuras: 2.</li>
+                <li>Capacidad máxima soportada: 2 GB.</li>
+            </ul>
+
+            <h4>Ranuras de Expansión</h4>
+
+            <ul>
+                <li>1 ranura AGP 4x para tarjeta de video.</li>
+                <li>3 ranuras PCI.</li>
+                <li>No cuenta con PCI-Express.</li>
+            </ul>
+
+            <h4>Almacenamiento Compatible</h4>
+
+            <ul>
+                <li>2 conectores IDE (PATA).</li>
+                <li>Compatible con hasta 4 dispositivos.</li>
+                <li>1 puerto para unidad de disquete.</li>
+                <li>No cuenta con conexión SATA.</li>
+            </ul>
+
+            <h4>Componentes Compatibles</h4>
+
+            <table>
+                <tr>
+                    <th>Componente</th>
+                    <th>Compatibilidad</th>
+                </tr>
+
+                <tr>
+                    <td>Fuente de poder</td>
+                    <td>ATX de 20 pines, mínimo 300W</td>
+                </tr>
+
+                <tr>
+                    <td>Memoria RAM</td>
+                    <td>DDR1 de marcas Kingston, Samsung, Corsair o Crucial</td>
+                </tr>
+
+                <tr>
+                    <td>Tarjeta de video</td>
+                    <td>AGP 4x (NVIDIA GeForce 4, FX 5200 o ATI Radeon 9200)</td>
+                </tr>
+
+                <tr>
+                    <td>Disco duro</td>
+                    <td>IDE (PATA), con opción a adaptador IDE-SATA</td>
+                </tr>
+            </table>
+
+            <h4>Componentes Encontrados en el Gabinete</h4>
+
+            <table>
+                <tr>
+                    <th>Componente</th>
+                    <th>Descripción</th>
+                </tr>
+
+                <tr>
+                    <td>Memoria RAM Kingston</td>
+                    <td>DDR1, 256 MB, 333 MHz, 184 pines</td>
+                </tr>
+
+                <tr>
+                    <td>Ventilador Martech</td>
+                    <td>12V DC, conector de 3 pines</td>
+                </tr>
+
+                <tr>
+                    <td>Disco Duro Western Digital WD200EB</td>
+                    <td>20 GB, IDE (PATA), 5400 RPM aproximadamente</td>
+                </tr>
+
+                <tr>
+                    <td>Fuente de Poder</td>
+                    <td>Fuente ATX genérica entre 250W y 300W</td>
+                </tr>
+            </table>
+        </article>
+        <article style="margin-top: 40px;">
+
+            <h3>Práctica 2: Identificación y Análisis de Procesadores</h3>
+
+            <div class="datos">
+                <p><strong>Alumno:</strong> Kevin Daniel Martínez Ibarra</p>
+            </div>
+
+            <p>
+                En esta práctica se realizó la observación e identificación de diversos
+                microprocesadores con el objetivo de conocer sus especificaciones,
+                velocidades, memoria caché, tipos de socket y diferencias entre modelos.
+            </p>
+
+            <h4>Tabla de Especificaciones de Procesadores</h4>
+
+            <table>
+                <tr>
+                    <th>Procesador</th>
+                    <th>Velocidad</th>
+                    <th>Caché</th>
+                    <th>Bus</th>
+                    <th>Socket</th>
+                </tr>
+
+                <tr>
+                    <td>Intel Pentium Dual Core E2140</td>
+                    <td>1.60 GHz</td>
+                    <td>1 MB</td>
+                    <td>800 MHz</td>
+                    <td>LGA 775</td>
+                </tr>
+
+                <tr>
+                    <td>Intel Pentium 4 531</td>
+                    <td>3.00 GHz</td>
+                    <td>1 MB</td>
+                    <td>800 MHz</td>
+                    <td>LGA 775</td>
+                </tr>
+
+                <tr>
+                    <td>AMD Sempron 3000+</td>
+                    <td>1.80 GHz</td>
+                    <td>256 KB</td>
+                    <td>No especificado</td>
+                    <td>Socket 754</td>
+                </tr>
+
+                <tr>
+                    <td>Intel Xeon</td>
+                    <td>Uso profesional</td>
+                    <td>Alta capacidad</td>
+                    <td>Bus especializado</td>
+                    <td>LGA especial</td>
+                </tr>
+
+                <tr>
+                    <td>Intel Celeron D 336</td>
+                    <td>2.80 GHz</td>
+                    <td>256 KB</td>
+                    <td>533 MHz</td>
+                    <td>LGA 775</td>
+                </tr>
+
+                <tr>
+                    <td>Intel Celeron 1100A</td>
+                    <td>1.10 GHz</td>
+                    <td>256 KB</td>
+                    <td>100 MHz</td>
+                    <td>Socket 370</td>
+                </tr>
+            </table>
+
+            <h4>Análisis General de los Procesadores</h4>
+
+            <p>
+                El procesador <strong>Intel Pentium Dual Core E2140</strong> se caracteriza
+                por integrar dos núcleos, ofreciendo un mejor rendimiento en tareas
+                múltiples comparado con procesadores más antiguos de un solo núcleo.
+            </p>
+
+            <p>
+                El <strong>Intel Pentium 4 531</strong> pertenece a una generación anterior,
+                destacando principalmente por su frecuencia elevada de funcionamiento,
+                aunque con menor eficiencia energética.
+            </p>
+
+            <p>
+                El <strong>AMD Sempron 3000+</strong> fue diseñado como una alternativa de
+                menor costo, siendo utilizado en computadoras de entrada para tareas
+                básicas.
+            </p>
+
+            <p>
+                El <strong>Intel Xeon</strong> está enfocado en ambientes de trabajo
+                profesionales y servidores, permitiendo una mayor estabilidad y soporte
+                para procesos exigentes.
+            </p>
+
+            <p>
+                Finalmente, los modelos <strong>Celeron</strong> fueron creados para
+                equipos de funciones básicas, ofreciendo menor desempeño pero siendo
+                suficientes para tareas sencillas.
+            </p>
+
+        </article>
+        <article style="margin-top: 40px;">
+
+            <h3>Práctica 3: Caracterización de Módulos de Memoria RAM</h3>
+
+            <div class="datos">
+                <p><strong>Alumno:</strong> Kevin Daniel Martínez Ibarra</p>
+                <p><strong>Materia:</strong> Arquitectura de Computadoras</p>
+            </div>
+
+            <p>
+                Durante esta práctica se realizó la inspección y análisis de módulos
+                de memoria RAM DDR4, observando características importantes como
+                capacidad, velocidad, voltaje de operación y compatibilidad.
+            </p>
+
+            <h4>Comparativa de Módulos de Memoria RAM</h4>
+
+            <table>
+                <tr>
+                    <th>Características</th>
+                    <th>Módulo 1 (SK Hynix)</th>
+                    <th>Módulo 2 (Samsung)</th>
+                </tr>
+
+                <tr>
+                    <td>Fabricante</td>
+                    <td>SK Hynix</td>
+                    <td>Samsung</td>
+                </tr>
+
+                <tr>
+                    <td>Modelo</td>
+                    <td>HMA82GU6JJR8N-VK</td>
+                    <td>M378A2K43CB1-CTD</td>
+                </tr>
+
+                <tr>
+                    <td>Capacidad</td>
+                    <td>16 GB</td>
+                    <td>16 GB</td>
+                </tr>
+
+                <tr>
+                    <td>Tipo de memoria</td>
+                    <td>DDR4 SDRAM</td>
+                    <td>DDR4 SDRAM</td>
+                </tr>
+
+                <tr>
+                    <td>Velocidad</td>
+                    <td>2666 MHz</td>
+                    <td>2666 MHz</td>
+                </tr>
+
+                <tr>
+                    <td>Arquitectura</td>
+                    <td>2Rx8 (Dual Rank)</td>
+                    <td>2Rx8 (Dual Rank)</td>
+                </tr>
+
+                <tr>
+                    <td>Factor de forma</td>
+                    <td>UDIMM (288 pines)</td>
+                    <td>UDIMM (288 pines)</td>
+                </tr>
+
+                <tr>
+                    <td>Voltaje</td>
+                    <td>1.2V</td>
+                    <td>1.2V</td>
+                </tr>
+
+                <tr>
+                    <td>Latencia CAS</td>
+                    <td>CL19</td>
+                    <td>CL19</td>
+                </tr>
+            </table>
+
+            <h4>Observaciones de los Módulos Analizados</h4>
+
+            <p>
+                El módulo <strong>SK Hynix</strong> cuenta con una capacidad de
+                16 GB y trabaja con tecnología DDR4, ofreciendo un buen desempeño
+                para tareas de alto rendimiento y multitarea.
+            </p>
+
+            <p>
+                El módulo <strong>Samsung</strong> presenta características muy
+                similares, compartiendo velocidad, capacidad y voltaje, lo que lo
+                convierte en una opción adecuada para configuraciones de doble canal
+                (Dual Channel).
+            </p>
+
+            <p>
+                Se observó que ambos módulos poseen especificaciones modernas y
+                compatibles con equipos de escritorio, proporcionando un mejor
+                rendimiento respecto a generaciones anteriores como DDR2 o DDR3.
+            </p>
+
+        </article>
+        <article style="margin-top: 40px;">
+
+            <h3>Práctica 3: Caracterización de Módulos de Memoria RAM</h3>
+
+            <div class="datos">
+                <p><strong>Alumno:</strong> Kevin Daniel Martínez Ibarra</p>
+                <p><strong>Materia:</strong> Arquitectura de Computadoras</p>
+            </div>
+
+            <p>
+                Durante esta práctica se realizó la inspección y análisis de módulos
+                de memoria RAM DDR4, observando características importantes como
+                capacidad, velocidad, voltaje de operación y compatibilidad.
+            </p>
+
+            <h4>Comparativa de Módulos de Memoria RAM</h4>
+
+            <table>
+                <tr>
+                    <th>Características</th>
+                    <th>Módulo 1 (SK Hynix)</th>
+                    <th>Módulo 2 (Samsung)</th>
+                </tr>
+
+                <tr>
+                    <td>Fabricante</td>
+                    <td>SK Hynix</td>
+                    <td>Samsung</td>
+                </tr>
+
+                <tr>
+                    <td>Modelo</td>
+                    <td>HMA82GU6JJR8N-VK</td>
+                    <td>M378A2K43CB1-CTD</td>
+                </tr>
+
+                <tr>
+                    <td>Capacidad</td>
+                    <td>16 GB</td>
+                    <td>16 GB</td>
+                </tr>
+
+                <tr>
+                    <td>Tipo de memoria</td>
+                    <td>DDR4 SDRAM</td>
+                    <td>DDR4 SDRAM</td>
+                </tr>
+
+                <tr>
+                    <td>Velocidad</td>
+                    <td>2666 MHz</td>
+                    <td>2666 MHz</td>
+                </tr>
+
+                <tr>
+                    <td>Arquitectura</td>
+                    <td>2Rx8 (Dual Rank)</td>
+                    <td>2Rx8 (Dual Rank)</td>
+                </tr>
+
+                <tr>
+                    <td>Factor de forma</td>
+                    <td>UDIMM (288 pines)</td>
+                    <td>UDIMM (288 pines)</td>
+                </tr>
+
+                <tr>
+                    <td>Voltaje</td>
+                    <td>1.2V</td>
+                    <td>1.2V</td>
+                </tr>
+
+                <tr>
+                    <td>Latencia CAS</td>
+                    <td>CL19</td>
+                    <td>CL19</td>
+                </tr>
+            </table>
+
+            <h4>Observaciones de los Módulos Analizados</h4>
+
+            <p>
+                El módulo <strong>SK Hynix</strong> cuenta con una capacidad de
+                16 GB y trabaja con tecnología DDR4, ofreciendo un buen desempeño
+                para tareas de alto rendimiento y multitarea.
+            </p>
+
+            <p>
+                El módulo <strong>Samsung</strong> presenta características muy
+                similares, compartiendo velocidad, capacidad y voltaje, lo que lo
+                convierte en una opción adecuada para configuraciones de doble canal
+                (Dual Channel).
+            </p>
+
+            <p>
+                Se observó que ambos módulos poseen especificaciones modernas y
+                compatibles con equipos de escritorio, proporcionando un mejor
+                rendimiento respecto a generaciones anteriores como DDR2 o DDR3.
+            </p>
+
+        </article>
